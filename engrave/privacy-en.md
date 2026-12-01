@@ -20,7 +20,7 @@ Engrave uses Google Firebase Analytics to understand how the app is used and to 
 
 - Scripture text and the notes you write are never sent.
 - Engrave turns off Firebase's use of the advertising identifier (IDFA).
-- Collection starts only after the consent step on first launch (including Google UMP in the EEA and UK).
+- In the EEA and UK, where consent is required, collection starts only after you consent through Google's consent form, and you can withdraw consent in Settings. In regions where no consent form is required, collection begins when the app starts.
 - Data is processed by Google under the [Firebase privacy information](https://firebase.google.com/support/privacy) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## 4. Children

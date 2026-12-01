@@ -20,7 +20,7 @@
 
 - 성경 본문과 사용자가 쓴 메모는 전송하지 않습니다.
 - Firebase의 광고 식별자(IDFA) 사용은 끕니다.
-- 최초 실행 시 동의 절차(EEA·영국은 Google UMP)를 거친 뒤에만 수집을 시작합니다.
+- 동의가 필요한 EEA·영국에서는 Google 동의 양식에서 동의한 뒤에만 수집을 시작하며, 설정에서 동의를 철회할 수 있습니다. 동의 양식이 필요 없는 지역에서는 앱 실행 시 수집이 시작됩니다.
 - 데이터는 [Firebase 개인정보 안내](https://firebase.google.com/support/privacy)와 [Google 개인정보처리방침](https://policies.google.com/privacy)에 따라 Google이 처리합니다.
 
 ## 4. 아동
