@@ -1,9 +1,9 @@
 # Engrave Privacy Policy
 
-Effective date: 2026-11-27
+Effective date: 2026-12-01
 
 ## 1. Data storage
-All Engrave data is stored only on your device. It is not collected by or transmitted to the developer's servers.
+Your writing records, notes and settings are stored only on your device. Engrave has no account and no developer server. The only data that leaves your device is the advertising data described in section 2 and the usage analytics described in section 3.
 
 ## 2. Advertising (Google AdMob)
 Engrave shows ads through Google AdMob. According to Google's official documentation, the AdMob SDK may collect:
@@ -15,8 +15,16 @@ What is collected and how it is processed is governed by [Google AdMob data disc
 - iOS: We request App Tracking Transparency (ATT) consent before using the advertising identifier. The app remains usable if you decline.
 - EEA and UK: We request consent through Google's User Messaging Platform (UMP), which you can change in settings.
 
-## 3. Children
+## 3. Usage analytics (Google Firebase Analytics)
+Engrave uses Google Firebase Analytics to understand how the app is used and to improve it. It records events such as: a verse was completed, a daily streak milestone, a rewarded ad result (completed, closed, failed), and spending of in-app manna. It also receives standard device and app information (device model, OS version, app version, country, an app-instance identifier) and the IP address of the request.
+
+- Scripture text and the notes you write are never sent.
+- Engrave turns off Firebase's use of the advertising identifier (IDFA).
+- Collection starts only after the consent step on first launch (including Google UMP in the EEA and UK).
+- Data is processed by Google under the [Firebase privacy information](https://firebase.google.com/support/privacy) and the [Google Privacy Policy](https://policies.google.com/privacy).
+
+## 4. Children
 Engrave is not directed to children under 13 and does not knowingly collect their personal information.
 
-## 4. Contact
+## 5. Contact
 studio.rex.apps@gmail.com
